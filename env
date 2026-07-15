@@ -1,0 +1,6 @@
+# MONGO_URI=mongodb+srv://saleem:saleem1234@saleem.xhqutzn.mongodb.net/course_new_version
+MONGO_URI=mongodb://localhost:27017/course_new_version
+KEY_SECRET=H22I5ZFd1V7B7dCSZQ1cXhw5
+KEY_ID=rzp_test_SR09r42uiQdRip
+JWT_SECRET=be5917b03e412c57926580b35d2be5b8d4b7c8bbb78e459f2b6db6890ae3ee152f4a5d3bd1bc82a5ccad57953379925b0873d08c85f05eb55a5c84976e1ff476
+JWT_EXPIRES_IN=1d
